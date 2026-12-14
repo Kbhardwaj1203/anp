@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You | ANP Privado — Pan Card Club Road, Baner, Pune</title>
+  <meta name="description" content="Thank you for registering your interest in ANP Privado at Pan Card Club Road, Baner, Pune." />
+  <meta name="theme-color" content="#12213d" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,500;1,6..96,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./style.css" />
+  <style>
+    .thankyou-page {
+      min-height: 100svh;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(183, 58, 70, 0.22), transparent 46%),
+        radial-gradient(circle at 85% 80%, rgba(42, 77, 130, 0.28), transparent 50%),
+        linear-gradient(155deg, #0b1326 0%, #13223e 55%, #0f1a33 100%);
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .thankyou-header {
+      padding: 1.25rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .thankyou-header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .thankyou-main {
+      padding: clamp(3rem, 7vh, 5rem) 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .thankyou-card {
+      width: min(100%, 720px);
+      background: rgba(15, 26, 51, 0.86);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(201, 217, 242, 0.2);
+      border-top: 4px solid var(--crimson);
+      border-radius: 16px;
+      padding: clamp(2rem, 5vw, 3.25rem);
+      text-align: center;
+      box-shadow: 0 28px 64px rgba(4, 8, 18, 0.55);
+      animation: tyRise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes tyRise {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .thankyou-check {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 1.4rem;
+      border-radius: 50%;
+      background: rgba(183, 58, 70, 0.18);
+      border: 2px solid var(--crimson);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+    }
+
+    .thankyou-card h1 {
+      margin: 0.45rem 0 0.9rem;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-optical-sizing: none;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.12;
+      color: #ffffff;
+    }
+
+    .thankyou-lead {
+      max-width: 56ch;
+      margin: 0 auto 1.75rem;
+      color: var(--ice-200);
+      font-size: 1.05rem;
+      line-height: 1.65;
+    }
+
+    .thankyou-summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin: 0 auto 2rem;
+      padding: 1.15rem;
+      border-radius: 10px;
+      background: rgba(10, 18, 36, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: left;
+    }
+
+    .thankyou-summary div {
+      display: grid;
+      gap: 0.25rem;
+    }
+
+    .thankyou-summary span {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #c9d9f2;
+    }
+
+    .thankyou-summary strong {
+      font-size: 0.95rem;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .thankyou-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.9rem;
+    }
+
+    .thankyou-footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 1.5rem 0 2rem;
+      font-size: 0.78rem;
+      color: rgba(226, 232, 240, 0.72);
+      line-height: 1.6;
+    }
+
+    @media (max-width: 640px) {
+      .thankyou-summary {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body class="thankyou-page">
+  <header class="thankyou-header">
+    <div class="container thankyou-header-inner">
+      <a href="./index.html" class="brand-link" aria-label="Return to ANP Privado Home">
+        <svg class="brand-wordmark" viewBox="0 0 236 48" width="180" height="36" role="img" aria-label="ANP Privado, Baner Pune">
+          <g fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 31L18.5 7H22.2L32.8 31H28.6L26 24.8H14.8L12.2 31H8ZM16.1 21.6H24.7L20.4 11.4L16.1 21.6Z" fill="currentColor" />
+            <path d="M11.5 28.5L25.5 6.5" stroke="#b73a46" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M37.5 31V7H41.4L55.2 24.5V7H58.9V31H55.2L41.2 13.3V31H37.5Z" fill="currentColor" />
+            <path d="M65.8 31V7H75.4C80.8 7 84.1 9.8 84.1 14.3C84.1 18.8 80.8 21.7 75.4 21.7H69.6V31H65.8ZM69.6 18.4H75.1C78.4 18.4 80.3 17 80.3 14.3C80.3 11.7 78.4 10.3 75.1 10.3H69.6V18.4Z" fill="currentColor" />
+            <line x1="94" y1="8" x2="94" y2="31" stroke="#b73a46" stroke-width="1.4" stroke-opacity="0.85" />
+            <path d="M104 23V9H110.2C113.2 9 115 10.6 115 13.2C115 15.8 113.2 17.4 110.2 17.4H106.2V23H104ZM106.2 15.4H110C111.8 15.4 112.8 14.6 112.8 13.2C112.8 11.8 111.8 11 110 11H106.2V15.4Z" fill="currentColor" />
+            <path d="M119 23V9H125.4C128.4 9 130.2 10.6 130.2 13.1C130.2 15.1 129 16.5 127 17L130.7 23H128.2L124.8 17.3H121.2V23H119ZM121.2 15.4H125.1C127 15.4 128 14.6 128 13.2C128 11.8 127 11 125.1 11H121.2V15.4Z" fill="currentColor" />
+            <path d="M135 23V9H137.2V23H135Z" fill="currentColor" />
+            <path d="M141.5 9H143.9L147.5 19.6L151.1 9H153.5L148.6 23H146.4L141.5 9Z" fill="currentColor" />
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M156.5 23L161.9 9H164.1L169.5 23H167.1L165.8 19.5H160.2L158.9 23H156.5ZM160.9 17.5H165.1L163 11.7L160.9 17.5Z" fill="currentColor" />
+            <path d="M157.8 22.4L164.4 8.6" stroke="#b73a46" stroke-width="2" stroke-linecap="round" />
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M173.5 23V9H178.6C182.9 9 185.5 11.7 185.5 16C185.5 20.3 182.9 23 178.6 23H173.5ZM175.7 21H178.5C181.6 21 183.2 19.2 183.2 16C183.2 12.8 181.6 11 178.5 11H175.7V21Z" fill="currentColor" />
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M196.5 23.3C192.4 23.3 189.5 20.2 189.5 16C189.5 11.8 192.4 8.7 196.5 8.7C200.6 8.7 203.5 11.8 203.5 16C203.5 20.2 200.6 23.3 196.5 23.3ZM196.5 21.2C199.3 21.2 201.2 19.1 201.2 16C201.2 12.9 199.3 10.8 196.5 10.8C193.7 10.8 191.8 12.9 191.8 16C191.8 19.1 193.7 21.2 196.5 21.2Z" fill="currentColor" />
+            <text x="104" y="36" fill="#c9d9f2" font-family="'Hanken Grotesk', sans-serif" font-size="7.5" font-weight="600" letter-spacing="2.8">BANER · PUNE</text>
+          </g>
+        </svg>
+      </a>
+      <a href="tel:+919503999320" class="header-phone">
+        <span>+91 95039 99320</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="thankyou-main">
+    <div class="container">
+      <div class="thankyou-card">
+        <div class="thankyou-check" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </div>
+        <p class="eyebrow eyebrow-ice">PRIVATE SITE VISIT &amp; FLOOR PLAN REQUEST CONFIRMED</p>
+        <h1 id="ty-heading">Thank You for Your Interest</h1>
+        <p class="thankyou-lead" id="ty-lead">
+          Your enquiry for <strong>ANP Privado</strong> has been received. Our authorised sales representative will connect with you shortly on <strong>+91 95039 99320</strong> with complete floor plans, brochure, and cost sheet details.
+        </p>
+
+        <div class="thankyou-summary">
+          <div>
+            <span>Selected Configuration</span>
+            <strong id="ty-bhk">3 BHK / 4 BHK Residences</strong>
+          </div>
+          <div>
+            <span>Direct Sales Helpline</span>
+            <strong>+91 95039 99320</strong>
+          </div>
+          <div>
+            <span>MahaRERA Registration</span>
+            <strong>PR1260002500840</strong>
+          </div>
+        </div>
+
+        <div class="thankyou-actions">
+          <a href="./index.html" class="btn btn-crimson">Back to ANP Privado</a>
+          <a href="tel:+919503999320" class="btn btn-outline-white">Call +91 95039 99320</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="thankyou-footer">
+    <div class="container">
+      <p>
+        Disclaimer: Property Pilot Ventures Private Limited (MahaRERA Agent Registration No.: A041262504420) is an authorised marketing channel partner for ANP Privado (Project MahaRERA Registration No.: PR1260002500840). All information, images, visuals, amenities, specifications, configurations, carpet areas, prices and other project details displayed on this website are for informational and illustrative purposes only and do not constitute an offer, commitment or contractual representation. Project details, specifications, amenities, prices, payment plans and unit availability are subject to change without prior notice. Images, renders and visuals are artistic impressions and may differ from the actual development. Interested buyers are advised to independently verify all project-related information, approvals, legal documents and details with the developer before making any purchase decision. Property Pilot Ventures Private Limited shall not be held responsible for any inadvertent errors, omissions or changes in the information presented herein. For accurate and updated project information, please contact the authorised sales representative.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      try {
+        var name = window.sessionStorage.getItem("anp_ty_name");
+        var bhk = window.sessionStorage.getItem("anp_ty_bhk");
+        var phone = window.sessionStorage.getItem("anp_ty_phone");
+        var headingEl = document.getElementById("ty-heading");
+        var leadEl = document.getElementById("ty-lead");
+        var bhkEl = document.getElementById("ty-bhk");
+        if (name && headingEl) {
+          headingEl.textContent = "Thank You, " + name;
+        }
+        if (bhk && bhkEl) {
+          bhkEl.textContent = bhk;
+        }
+        if (phone && leadEl) {
+          leadEl.innerHTML =
+            "Your enquiry for <strong>ANP Privado</strong> (" +
+            (bhk || "Residence Inquiry") +
+            ") has been received for <strong>" +
+            phone +
+            "</strong>. Our authorised sales representative will reach out shortly with floor plans and pricing.";
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
